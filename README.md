@@ -144,7 +144,7 @@ Please follow standard Java code style and include unit tests for new behavior.
 
 This repository is unlicensed by default. Add a LICENSE file (for example MIT, Apache-2.0) to allow others to use it. Example: `LICENSE` (MIT)
 
-## Contact
+
 ## 📱 Contact 
 
 - Name: Shoyombo Moshood Olanrewaju
