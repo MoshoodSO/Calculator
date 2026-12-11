@@ -146,7 +146,8 @@ This repository is unlicensed by default. Add a LICENSE file (for example MIT, A
 
 
 ## 📱 Contact 
-Created by MoshoodSO. For questions and contributions, open an issue or pull request on GitHub:
+
+Created by MoshoodSO. For questions and contributions, 
 - Name: Shoyombo Moshood Olanrewaju
 - GitHub: https://github.com/MoshoodSO
 - LinkedIn: https://www.linkedin.com/in/shoyombo-moshood-582003126
