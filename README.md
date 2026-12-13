@@ -154,4 +154,4 @@ Created by
 - Personal site: https://moshoodso.vercel.app/
 - Email: shoyombomoshood1@gmail.com
 
-For questions and contributions, contact!
+For questions and contributions, kindly contact.
